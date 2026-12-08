@@ -19,9 +19,69 @@
   <itunes:owner>
     <itunes:name>This Week in Tech Archive</itunes:name>
   </itunes:owner>
-  <lastBuildDate>Tue, 01 Dec 2026 05:48:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 04:25:08 +0000</lastBuildDate>
   <generator>twit-archive</generator>
   <atom:link href="https://kyerussell.github.io/twit-archive/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>1113: The Circus Will Move On</title>
+    <itunes:title>The Circus Will Move On</itunes:title>
+    <itunes:episode>1113</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">twit-archive-ep-1113</guid>
+    <link>https://twit.tv/shows/this-week-in-tech/episodes/1113</link>
+    <pubDate>Sun, 06 Dec 2026 23:50:56 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1113/9bac599d-edfc-4a59-ae0d-404ec0853633.mp3" length="193131833" type="audio/mpeg"/>
+    <itunes:duration>3:21:10</itunes:duration>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863941/hero/TWIT1113_thumbnail.jpg"/>
+    <itunes:author>Leo Laporte</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:subtitle>AI Puts Cryptography to the Test &amp;amp; Security Experts on Edge</itunes:subtitle>
+    <itunes:summary><![CDATA[AI Puts Cryptography to the Test &amp; Security Experts on Edge]]></itunes:summary>
+    <description><![CDATA[<p><strong>Guests:</strong> Jennifer Pattison Tuohy, Harry McCracken, Dan Patterson</p>
+<p>NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most? Between urgent government advisories, nervous investors, and privacy landmines in your smart home, this episode tackles why trust in technology has never felt more fragile (or more fiercely debated).</p><ul><li>Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns</li><li>AI encryption scare crypto market panic</li><li>Chrome will stop trusting popular HTTPS certificates in March</li><li>Germany and Estonia move to speed up encryption upgrade, Politico reports</li><li>The Myth of Jensen Huang Is Unraveling</li><li>Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed</li><li>Chamberlain is giving itself a permanent license to your data and may use it to train AI</li><li>Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</li><li>Amazon launches AI office apps to challenge Microsoft and Google</li><li>Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone</li><li>OpenAI investor doubts grow over valuation and cash needs</li><li>YouTube TV Base Plan Price Is Going Up by $7 per Month</li><li>Drake’s ‘<em>Fortnite</em>’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History</li><li>Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO</li><li>Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs</li><li>US official: China tested a new kind of space weapon nobody else has</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html" rel="nofollow" target="_blank">Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns</a></li>
+<li><a href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security" rel="nofollow" target="_blank">‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption</a></li>
+<li><a href="https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic" rel="nofollow" target="_blank">AI encryption scare crypto market panic</a></li>
+<li><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march" rel="nofollow" target="_blank">Chrome will stop trusting popular HTTPS certificates in March</a></li>
+<li><a href="https://thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico" rel="nofollow" target="_blank">Germany and Estonia move to speed up encryption upgrade, Politico reports</a></li>
+<li><a href="https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656" rel="nofollow" target="_blank">The Myth of Jensen Huang Is Unraveling</a></li>
+<li><a href="https://apple.news/AqQp7S-6ATFi49FntFLKvuw" rel="nofollow" target="_blank">Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed</a></li>
+<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" rel="nofollow" target="_blank">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a></li>
+<li><a href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi" rel="nofollow" target="_blank">Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</a></li>
+<li><a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides" rel="nofollow" target="_blank">Amazon launches AI office apps to challenge Microsoft and Google</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone" rel="nofollow" target="_blank">Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone</a></li>
+<li><a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1" rel="nofollow" target="_blank">OpenAI investor doubts grow over valuation and cash needs</a></li>
+<li><a href="https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/" rel="nofollow" target="_blank">YouTube TV Base Plan Price Is Going Up by $7 per Month</a></li>
+<li><a href="https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/" rel="nofollow" target="_blank">Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo" rel="nofollow" target="_blank">Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO</a></li>
+<li><a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m" rel="nofollow" target="_blank">Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs</a></li>
+<li><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon" rel="nofollow" target="_blank">US official: China tested a new kind of space weapon nobody else has</a></li>
+</ul>]]></description>
+    <content:encoded><![CDATA[<p><strong>Guests:</strong> Jennifer Pattison Tuohy, Harry McCracken, Dan Patterson</p>
+<p>NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most? Between urgent government advisories, nervous investors, and privacy landmines in your smart home, this episode tackles why trust in technology has never felt more fragile (or more fiercely debated).</p><ul><li>Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns</li><li>AI encryption scare crypto market panic</li><li>Chrome will stop trusting popular HTTPS certificates in March</li><li>Germany and Estonia move to speed up encryption upgrade, Politico reports</li><li>The Myth of Jensen Huang Is Unraveling</li><li>Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed</li><li>Chamberlain is giving itself a permanent license to your data and may use it to train AI</li><li>Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</li><li>Amazon launches AI office apps to challenge Microsoft and Google</li><li>Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone</li><li>OpenAI investor doubts grow over valuation and cash needs</li><li>YouTube TV Base Plan Price Is Going Up by $7 per Month</li><li>Drake’s ‘<em>Fortnite</em>’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History</li><li>Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO</li><li>Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs</li><li>US official: China tested a new kind of space weapon nobody else has</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html" rel="nofollow" target="_blank">Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns</a></li>
+<li><a href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security" rel="nofollow" target="_blank">‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption</a></li>
+<li><a href="https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic" rel="nofollow" target="_blank">AI encryption scare crypto market panic</a></li>
+<li><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march" rel="nofollow" target="_blank">Chrome will stop trusting popular HTTPS certificates in March</a></li>
+<li><a href="https://thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico" rel="nofollow" target="_blank">Germany and Estonia move to speed up encryption upgrade, Politico reports</a></li>
+<li><a href="https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656" rel="nofollow" target="_blank">The Myth of Jensen Huang Is Unraveling</a></li>
+<li><a href="https://apple.news/AqQp7S-6ATFi49FntFLKvuw" rel="nofollow" target="_blank">Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed</a></li>
+<li><a href="https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license" rel="nofollow" target="_blank">Chamberlain is giving itself a permanent license to your data and may use it to train AI</a></li>
+<li><a href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi" rel="nofollow" target="_blank">Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</a></li>
+<li><a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides" rel="nofollow" target="_blank">Amazon launches AI office apps to challenge Microsoft and Google</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone" rel="nofollow" target="_blank">Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone</a></li>
+<li><a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1" rel="nofollow" target="_blank">OpenAI investor doubts grow over valuation and cash needs</a></li>
+<li><a href="https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/" rel="nofollow" target="_blank">YouTube TV Base Plan Price Is Going Up by $7 per Month</a></li>
+<li><a href="https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/" rel="nofollow" target="_blank">Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo" rel="nofollow" target="_blank">Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO</a></li>
+<li><a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m" rel="nofollow" target="_blank">Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs</a></li>
+<li><a href="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon" rel="nofollow" target="_blank">US official: China tested a new kind of space weapon nobody else has</a></li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>1112: Golden Retriever Energy</title>
     <itunes:title>Golden Retriever Energy</itunes:title>
@@ -30,7 +90,7 @@
     <guid isPermaLink="false">twit-archive-ep-1112</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1112</link>
     <pubDate>Mon, 30 Nov 2026 05:36:45 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="172168671" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="172165745" type="audio/mpeg"/>
     <itunes:duration>2:58:19</itunes:duration>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863879/hero/TWIT1112_thumbnail.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
@@ -38,7 +98,7 @@
     <itunes:subtitle>NVIDIA Shakeup, AI Solves P=NP(?), 1Password &amp;amp; US Air Force Hacked</itunes:subtitle>
     <itunes:summary><![CDATA[NVIDIA Shakeup, AI Solves P=NP(?), 1Password &amp; US Air Force Hacked]]></itunes:summary>
     <description><![CDATA[<p><strong>Guests:</strong> Daniel Rubino, Gina Smith, Alex Wilhelm</p>
-<p>Jensen Huang returns to NVIDIA amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta smart glasses, disturbing failures in AI kids' toys, and the annual return of Sweden's famous Gävle Goat.<br/><br/>• Jensen Huang reinstated as NVIDIA CEO as stock surges 33%<br/>• Inside the Trump administration's takeover of NVIDIA and S&amp;P governance warnings<br/>• NVIDIA Blackwell AI chips discovered at China site linked to Alice Huang<br/>• AI solves math's most famous problem and rumors of secret P=NP cryptography breakthroughs<br/>• Major data breaches hit the US Air Force Cloud One platform, Todoist, and 1Password<br/>• China’s Salt Typhoon and North Korean hackers deploy new ARTEX malware<br/>• Google DeepMind credits AI self-improvement for recent capability leaps<br/>• Anthropic denies claims that Claude is trained to sabotage work<br/>• Meta Muse AI agent shops Walmart Black Friday deals<br/>• Global privacy crackdown on Meta smart glasses<br/>• New York bans AI chatbot toys for kids following disturbing content scandals<br/>• Using AI as a dating wingman<br/>• Quad9 DNS service deactivates in France<br/>• Why your family needs a shared two-factor authentication (2FA) code<br/>• Scientists keep a human liver alive outside the body for a record seven weeks<br/>• The return of Sweden's Gävlebocken (Gävle Goat) for the holiday season</p>
+<p>Jensen Huang returns to NVIDIA amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta smart glasses, disturbing failures in AI kids' toys, and the annual return of Sweden's famous Gävle Goat.</p><ul><li>Jensen Huang reinstated as NVIDIA CEO as stock surges 33%</li><li>Inside the Trump administration's takeover of NVIDIA and S&amp;P governance warnings</li><li>NVIDIA Blackwell AI chips discovered at China site linked to Alice Huang</li><li>AI solves math's most famous problem and rumors of secret P=NP cryptography breakthroughs</li><li>Major data breaches hit the US Air Force Cloud One platform, Todoist, and 1Password</li><li>China’s Salt Typhoon and North Korean hackers deploy new ARTEX malware</li><li>Google DeepMind credits AI self-improvement for recent capability leaps</li><li>Anthropic denies claims that Claude is trained to sabotage work</li><li>Meta Muse AI agent shops Walmart Black Friday deals</li><li>Global privacy crackdown on Meta smart glasses</li><li>New York bans AI chatbot toys for kids following disturbing content scandals</li><li>Using AI as a dating wingman</li><li>Quad9 DNS service deactivates in France</li><li>Why your family needs a shared two-factor authentication (2FA) code</li><li>Scientists keep a human liver alive outside the body for a record seven weeks</li><li>The return of Sweden's Gävlebocken (Gävle Goat) for the holiday season</li></ul>
 <h3>Links</h3>
 <ul>
 <li><a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html" rel="nofollow" target="_blank">Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 33%</a></li>
@@ -71,7 +131,7 @@
 <li><a href="https://www.hollywoodreporter.com/movies/movie-news/you-can-see-everything-streaming-release-fielder-holmes-doc-1236761736/" rel="nofollow" target="_blank">You Can See Everything' Now Streaming: Where to Watch Nathan Fielder's Elizabeth Holmes Doc Online</a></li>
 </ul>]]></description>
     <content:encoded><![CDATA[<p><strong>Guests:</strong> Daniel Rubino, Gina Smith, Alex Wilhelm</p>
-<p>Jensen Huang returns to NVIDIA amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta smart glasses, disturbing failures in AI kids' toys, and the annual return of Sweden's famous Gävle Goat.<br/><br/>• Jensen Huang reinstated as NVIDIA CEO as stock surges 33%<br/>• Inside the Trump administration's takeover of NVIDIA and S&amp;P governance warnings<br/>• NVIDIA Blackwell AI chips discovered at China site linked to Alice Huang<br/>• AI solves math's most famous problem and rumors of secret P=NP cryptography breakthroughs<br/>• Major data breaches hit the US Air Force Cloud One platform, Todoist, and 1Password<br/>• China’s Salt Typhoon and North Korean hackers deploy new ARTEX malware<br/>• Google DeepMind credits AI self-improvement for recent capability leaps<br/>• Anthropic denies claims that Claude is trained to sabotage work<br/>• Meta Muse AI agent shops Walmart Black Friday deals<br/>• Global privacy crackdown on Meta smart glasses<br/>• New York bans AI chatbot toys for kids following disturbing content scandals<br/>• Using AI as a dating wingman<br/>• Quad9 DNS service deactivates in France<br/>• Why your family needs a shared two-factor authentication (2FA) code<br/>• Scientists keep a human liver alive outside the body for a record seven weeks<br/>• The return of Sweden's Gävlebocken (Gävle Goat) for the holiday season</p>
+<p>Jensen Huang returns to NVIDIA amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta smart glasses, disturbing failures in AI kids' toys, and the annual return of Sweden's famous Gävle Goat.</p><ul><li>Jensen Huang reinstated as NVIDIA CEO as stock surges 33%</li><li>Inside the Trump administration's takeover of NVIDIA and S&amp;P governance warnings</li><li>NVIDIA Blackwell AI chips discovered at China site linked to Alice Huang</li><li>AI solves math's most famous problem and rumors of secret P=NP cryptography breakthroughs</li><li>Major data breaches hit the US Air Force Cloud One platform, Todoist, and 1Password</li><li>China’s Salt Typhoon and North Korean hackers deploy new ARTEX malware</li><li>Google DeepMind credits AI self-improvement for recent capability leaps</li><li>Anthropic denies claims that Claude is trained to sabotage work</li><li>Meta Muse AI agent shops Walmart Black Friday deals</li><li>Global privacy crackdown on Meta smart glasses</li><li>New York bans AI chatbot toys for kids following disturbing content scandals</li><li>Using AI as a dating wingman</li><li>Quad9 DNS service deactivates in France</li><li>Why your family needs a shared two-factor authentication (2FA) code</li><li>Scientists keep a human liver alive outside the body for a record seven weeks</li><li>The return of Sweden's Gävlebocken (Gävle Goat) for the holiday season</li></ul>
 <h3>Links</h3>
 <ul>
 <li><a href="https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html" rel="nofollow" target="_blank">Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 33%</a></li>
@@ -112,7 +172,7 @@
     <guid isPermaLink="false">twit-archive-ep-1111</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1111</link>
     <pubDate>Mon, 23 Nov 2026 03:44:09 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="185568025" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="185567190" type="audio/mpeg"/>
     <itunes:duration>3:12:47</itunes:duration>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863831/hero/TWIT1111_thumbnail.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
@@ -176,7 +236,7 @@
     <guid isPermaLink="false">twit-archive-ep-1110</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1110</link>
     <pubDate>Mon, 16 Nov 2026 02:22:07 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1110/04b03f4d-296d-4181-b174-7b2572ad04e5.mp3" length="160620876" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1110/04b03f4d-296d-4181-b174-7b2572ad04e5.mp3" length="161584689" type="audio/mpeg"/>
     <itunes:duration>2:47:18</itunes:duration>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863756/hero/TWIT1110_thumbnail.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
@@ -234,7 +294,7 @@
     <guid isPermaLink="false">twit-archive-ep-1109</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1109</link>
     <pubDate>Mon, 09 Nov 2026 04:31:08 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1109/f791a2ee-dbac-48db-86f2-bfa67b37bfed.mp3" length="200645903" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1109/f791a2ee-dbac-48db-86f2-bfa67b37bfed.mp3" length="200164414" type="audio/mpeg"/>
     <itunes:duration>3:28:30</itunes:duration>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863669/hero/TWIT1109_thumbnail.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
