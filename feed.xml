@@ -19,24 +19,96 @@
   <itunes:owner>
     <itunes:name>This Week in Tech Archive</itunes:name>
   </itunes:owner>
-  <lastBuildDate>Tue, 08 Dec 2026 04:25:08 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 15:25:21 +0000</lastBuildDate>
   <generator>twit-archive</generator>
   <atom:link href="https://kyerussell.github.io/twit-archive/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-    <title>1113: The Circus Will Move On</title>
-    <itunes:title>The Circus Will Move On</itunes:title>
+    <title>This Week in Tech 1114</title>
+    <itunes:episode>1114</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">twit-archive-ep-1114</guid>
+    <link>https://twit.tv/shows/this-week-in-tech/episodes/1114</link>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1114/2eb8cc14-cce7-43e4-8200-52654beb8a10.mp3" length="158594192" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
+    <itunes:author>Leo Laporte</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:subtitle>Claudolesence</itunes:subtitle>
+    <itunes:summary><![CDATA[Claudolesence]]></itunes:summary>
+    <description><![CDATA[<p><strong>Guests:</strong> Abrar Al-Heeti, Joey de Villa, Owen JJ Stone</p>
+<p>Congress is sneaking sweeping surveillance bills into must-pass legislation just as AI leaps ahead and encrypted services hang in the balance. Hear what these moves could mean for personal privacy, open-source AI, and who wants to control the next era of technology.</p><ul><li>TRACE Act Would Put KYC on Open-Weight AI Downloads</li><li>House Votes to Ban Sales of Chinese Cars in the U.S.</li><li>Dario Amodei Is TIME’s 2026 Person of the Year</li><li>Anthropic bans models from being used to break cryptography</li><li>How Anthropic’s AI Discovery Ignited a Race to Protect the Internet</li><li>Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days</li><li>Project gutenberg suffers two-week outage after cyberattack vandalized book pages with porn links</li><li>Last week's DoorDash data breach reportedly impacted more than 273 million people</li><li>Hidden AI hacking wave hits thousands, far exceeding public disclosures</li><li>Foreign hackers breached two US Cyber Command networks, NBC News reports</li><li>Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders</li><li>UK Atomic Energy Authority hit by cyber incident</li><li>OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</li><li>Lawmakers Probe Data Security at ID Verification Firms – Krebs on Security</li><li>Kai Cenat Inks Major $125 Million Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More</li><li>Asteroids Named After Tom Lehrer and 'Weird Al' Yankovic - Slashdot</li><li>YouTube Enters Audiobook Market to Take on Spotify, Amazon</li><li>Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</li><li>Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage</li><li>Most Data Centers Planned for Texas Don’t Yet Have Customers</li><li>SpaceX, Tesla Call Off Talks to Execute Largest Merger in History</li><li>Voyager 1 resumes talking to engineers after a computer reset</li><li>Robot ‘Children’ Are Becoming Real Family in Aging Japan</li><li>Acorn Computers co-founder Chris Curry dies aged 80</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://x.com/matthew_d_green/status/2131211650216636517" rel="nofollow" target="_blank">Matthew Green on X: I realize everyone has bigger things to worry about right now. But while everyone was distracted, representatives in the House managed to sneak the entire STOP CSAM act into the FY2027 NDAA bill. </a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html" rel="nofollow" target="_blank">TRACE Act Would Put KYC on Open-Weight AI Downloads</a></li>
+<li><a href="https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html" rel="nofollow" target="_blank">House Votes to Ban Sales of Chinese Cars in the U.S.</a></li>
+<li><a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" rel="nofollow" target="_blank">Dario Amodei Is TIME’s 2026 Person of the Year</a></li>
+<li><a href="https://www.semafor.com/article/12/09/2026/anthropic-bans-models-from-being-used-to-break-cryptography" rel="nofollow" target="_blank">Anthropic bans models from being used to break cryptography</a></li>
+<li><a href="https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" rel="nofollow" target="_blank">How Anthropic’s AI Discovery Ignited a Race to Protect the Internet</a></li>
+<li><a href="https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419" rel="nofollow" target="_blank">Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days</a></li>
+<li><a href="https://news.slashdot.org/story/26/12/07/0645234/project-gutenberg-suffers-two-week-outage-after-cyberattack-vandalized-book-pages-with-porn-links" rel="nofollow" target="_blank">Project gutenberg suffers two week outage after cyberattack vandalized book pages with porn links</a></li>
+<li><a href="https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people" rel="nofollow" target="_blank">Last week's DoorDash data breach reportedly impacted more than 273 million people</a></li>
+<li><a href="https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks" rel="nofollow" target="_blank">Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures</a></li>
+<li><a href="https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline" rel="nofollow" target="_blank">Foreign hackers breached two US Cyber Command networks, NBC News reports</a></li>
+<li><a href="https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html" rel="nofollow" target="_blank">Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders</a></li>
+<li><a href="https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1" rel="nofollow" target="_blank">UK Atomic Energy Authority hit by cyber incident</a></li>
+<li><a href="https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology" rel="nofollow" target="_blank">OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/" rel="nofollow" target="_blank">Lawmakers Probe Data Security at ID Verification Firms – Krebs on Security</a></li>
+<li><a href="https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/" rel="nofollow" target="_blank">Kai Cenat Inks Major $125 Million Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More</a></li>
+<li><a href="https://science.slashdot.org/story/26/09/24/009238/asteroids-named-after-tom-lehrer-and-weird-al-yankovic?sdsrc=rel" rel="nofollow" target="_blank">Asteroids Named After Tom Lehrer and 'Weird Al' Yankovic - Slashdot</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon" rel="nofollow" target="_blank">YouTube Enters Audiobook Market to Take on Spotify, Amazon</a></li>
+<li><a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k" rel="nofollow" target="_blank">Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</a></li>
+<li><a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" rel="nofollow" target="_blank">Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage,</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers" rel="nofollow" target="_blank">Most Data Centers Planned for Texas Don’t Yet Have Customers</a></li>
+<li><a href="https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=rss_Technology" rel="nofollow" target="_blank">SpaceX, Tesla Call Off Talks to Execute Largest Merger in History</a></li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115" rel="nofollow" target="_blank">Voyager 1 resumes talking to engineers after a computer reset</a></li>
+<li><a href="https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink" rel="nofollow" target="_blank">Robot ‘Children’ Are Becoming Real Family in Aging Japan</a></li>
+<li><a href="https://www.bbc.com/news/articles/cw62p1pevy79o" rel="nofollow" target="_blank">Acorn Computers co-founder Chris Curry dies aged 80</a></li>
+</ul>]]></description>
+    <content:encoded><![CDATA[<p><strong>Guests:</strong> Abrar Al-Heeti, Joey de Villa, Owen JJ Stone</p>
+<p>Congress is sneaking sweeping surveillance bills into must-pass legislation just as AI leaps ahead and encrypted services hang in the balance. Hear what these moves could mean for personal privacy, open-source AI, and who wants to control the next era of technology.</p><ul><li>TRACE Act Would Put KYC on Open-Weight AI Downloads</li><li>House Votes to Ban Sales of Chinese Cars in the U.S.</li><li>Dario Amodei Is TIME’s 2026 Person of the Year</li><li>Anthropic bans models from being used to break cryptography</li><li>How Anthropic’s AI Discovery Ignited a Race to Protect the Internet</li><li>Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days</li><li>Project gutenberg suffers two-week outage after cyberattack vandalized book pages with porn links</li><li>Last week's DoorDash data breach reportedly impacted more than 273 million people</li><li>Hidden AI hacking wave hits thousands, far exceeding public disclosures</li><li>Foreign hackers breached two US Cyber Command networks, NBC News reports</li><li>Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders</li><li>UK Atomic Energy Authority hit by cyber incident</li><li>OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</li><li>Lawmakers Probe Data Security at ID Verification Firms – Krebs on Security</li><li>Kai Cenat Inks Major $125 Million Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More</li><li>Asteroids Named After Tom Lehrer and 'Weird Al' Yankovic - Slashdot</li><li>YouTube Enters Audiobook Market to Take on Spotify, Amazon</li><li>Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</li><li>Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage</li><li>Most Data Centers Planned for Texas Don’t Yet Have Customers</li><li>SpaceX, Tesla Call Off Talks to Execute Largest Merger in History</li><li>Voyager 1 resumes talking to engineers after a computer reset</li><li>Robot ‘Children’ Are Becoming Real Family in Aging Japan</li><li>Acorn Computers co-founder Chris Curry dies aged 80</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://x.com/matthew_d_green/status/2131211650216636517" rel="nofollow" target="_blank">Matthew Green on X: I realize everyone has bigger things to worry about right now. But while everyone was distracted, representatives in the House managed to sneak the entire STOP CSAM act into the FY2027 NDAA bill. </a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html" rel="nofollow" target="_blank">TRACE Act Would Put KYC on Open-Weight AI Downloads</a></li>
+<li><a href="https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html" rel="nofollow" target="_blank">House Votes to Ban Sales of Chinese Cars in the U.S.</a></li>
+<li><a href="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" rel="nofollow" target="_blank">Dario Amodei Is TIME’s 2026 Person of the Year</a></li>
+<li><a href="https://www.semafor.com/article/12/09/2026/anthropic-bans-models-from-being-used-to-break-cryptography" rel="nofollow" target="_blank">Anthropic bans models from being used to break cryptography</a></li>
+<li><a href="https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html" rel="nofollow" target="_blank">How Anthropic’s AI Discovery Ignited a Race to Protect the Internet</a></li>
+<li><a href="https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419" rel="nofollow" target="_blank">Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days</a></li>
+<li><a href="https://news.slashdot.org/story/26/12/07/0645234/project-gutenberg-suffers-two-week-outage-after-cyberattack-vandalized-book-pages-with-porn-links" rel="nofollow" target="_blank">Project gutenberg suffers two week outage after cyberattack vandalized book pages with porn links</a></li>
+<li><a href="https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people" rel="nofollow" target="_blank">Last week's DoorDash data breach reportedly impacted more than 273 million people</a></li>
+<li><a href="https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks" rel="nofollow" target="_blank">Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures</a></li>
+<li><a href="https://thenextweb.com/news/cyber-command-hacked-pentagon-software-factories-offline" rel="nofollow" target="_blank">Foreign hackers breached two US Cyber Command networks, NBC News reports</a></li>
+<li><a href="https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html" rel="nofollow" target="_blank">Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders</a></li>
+<li><a href="https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1" rel="nofollow" target="_blank">UK Atomic Energy Authority hit by cyber incident</a></li>
+<li><a href="https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology" rel="nofollow" target="_blank">OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/" rel="nofollow" target="_blank">Lawmakers Probe Data Security at ID Verification Firms – Krebs on Security</a></li>
+<li><a href="https://variety.com/2026/digital/news/kai-cenat-amazon-exclusive-twitch-livestreams-prime-video-1236965613/" rel="nofollow" target="_blank">Kai Cenat Inks Major $125 Million Amazon Pact Spanning Exclusive Twitch Livestreams, Prime Video Series and More</a></li>
+<li><a href="https://science.slashdot.org/story/26/09/24/009238/asteroids-named-after-tom-lehrer-and-weird-al-yankovic?sdsrc=rel" rel="nofollow" target="_blank">Asteroids Named After Tom Lehrer and 'Weird Al' Yankovic - Slashdot</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon" rel="nofollow" target="_blank">YouTube Enters Audiobook Market to Take on Spotify, Amazon</a></li>
+<li><a href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k" rel="nofollow" target="_blank">Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</a></li>
+<li><a href="https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage" rel="nofollow" target="_blank">Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage,</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers" rel="nofollow" target="_blank">Most Data Centers Planned for Texas Don’t Yet Have Customers</a></li>
+<li><a href="https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=rss_Technology" rel="nofollow" target="_blank">SpaceX, Tesla Call Off Talks to Execute Largest Merger in History</a></li>
+<li><a href="https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115" rel="nofollow" target="_blank">Voyager 1 resumes talking to engineers after a computer reset</a></li>
+<li><a href="https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s&amp;utm_source=reddit&amp;utm_medium=social&amp;utm_content=business&amp;utm_campaign=giftlink" rel="nofollow" target="_blank">Robot ‘Children’ Are Becoming Real Family in Aging Japan</a></li>
+<li><a href="https://www.bbc.com/news/articles/cw62p1pevy79o" rel="nofollow" target="_blank">Acorn Computers co-founder Chris Curry dies aged 80</a></li>
+</ul>]]></content:encoded>
+  </item>
+  <item>
+    <title>This Week in Tech 1113</title>
     <itunes:episode>1113</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <guid isPermaLink="false">twit-archive-ep-1113</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1113</link>
-    <pubDate>Sun, 06 Dec 2026 23:50:56 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1113/9bac599d-edfc-4a59-ae0d-404ec0853633.mp3" length="193131833" type="audio/mpeg"/>
-    <itunes:duration>3:21:10</itunes:duration>
-    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/12/863941/hero/TWIT1113_thumbnail.jpg"/>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1113/9bac599d-edfc-4a59-ae0d-404ec0853633.mp3" length="193613739" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:subtitle>AI Puts Cryptography to the Test &amp;amp; Security Experts on Edge</itunes:subtitle>
-    <itunes:summary><![CDATA[AI Puts Cryptography to the Test &amp; Security Experts on Edge]]></itunes:summary>
+    <itunes:subtitle>The Circus Will Move On</itunes:subtitle>
+    <itunes:summary><![CDATA[The Circus Will Move On]]></itunes:summary>
     <description><![CDATA[<p><strong>Guests:</strong> Jennifer Pattison Tuohy, Harry McCracken, Dan Patterson</p>
 <p>NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most? Between urgent government advisories, nervous investors, and privacy landmines in your smart home, this episode tackles why trust in technology has never felt more fragile (or more fiercely debated).</p><ul><li>Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns</li><li>AI encryption scare crypto market panic</li><li>Chrome will stop trusting popular HTTPS certificates in March</li><li>Germany and Estonia move to speed up encryption upgrade, Politico reports</li><li>The Myth of Jensen Huang Is Unraveling</li><li>Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed</li><li>Chamberlain is giving itself a permanent license to your data and may use it to train AI</li><li>Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</li><li>Amazon launches AI office apps to challenge Microsoft and Google</li><li>Meta Muse Charm Review: $299 AI Gadget Is Poised to Rival Smartphone</li><li>OpenAI investor doubts grow over valuation and cash needs</li><li>YouTube TV Base Plan Price Is Going Up by $7 per Month</li><li>Drake’s ‘<em>Fortnite</em>’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History</li><li>Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO</li><li>Intel Confirms Unfixable Hyper-Threading Flaw in Alder, Raptor, and Meteor Lake CPUs</li><li>US official: China tested a new kind of space weapon nobody else has</li></ul>
 <h3>Links</h3>
@@ -83,20 +155,18 @@
 </ul>]]></content:encoded>
   </item>
   <item>
-    <title>1112: Golden Retriever Energy</title>
-    <itunes:title>Golden Retriever Energy</itunes:title>
+    <title>This Week in Tech 1112</title>
     <itunes:episode>1112</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <guid isPermaLink="false">twit-archive-ep-1112</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1112</link>
-    <pubDate>Mon, 30 Nov 2026 05:36:45 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="172165745" type="audio/mpeg"/>
-    <itunes:duration>2:58:19</itunes:duration>
-    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863879/hero/TWIT1112_thumbnail.jpg"/>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="171683003" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:subtitle>NVIDIA Shakeup, AI Solves P=NP(?), 1Password &amp;amp; US Air Force Hacked</itunes:subtitle>
-    <itunes:summary><![CDATA[NVIDIA Shakeup, AI Solves P=NP(?), 1Password &amp; US Air Force Hacked]]></itunes:summary>
+    <itunes:subtitle>Golden Retriever Energy</itunes:subtitle>
+    <itunes:summary><![CDATA[Golden Retriever Energy]]></itunes:summary>
     <description><![CDATA[<p><strong>Guests:</strong> Daniel Rubino, Gina Smith, Alex Wilhelm</p>
 <p>Jensen Huang returns to NVIDIA amid a massive political and financial shakeup, AI models reportedly crack major math and cryptography secrets, and major cyberattacks hit 1Password, Todoist, and the US Air Force. Plus, we unpack the global crackdown on Meta smart glasses, disturbing failures in AI kids' toys, and the annual return of Sweden's famous Gävle Goat.</p><ul><li>Jensen Huang reinstated as NVIDIA CEO as stock surges 33%</li><li>Inside the Trump administration's takeover of NVIDIA and S&amp;P governance warnings</li><li>NVIDIA Blackwell AI chips discovered at China site linked to Alice Huang</li><li>AI solves math's most famous problem and rumors of secret P=NP cryptography breakthroughs</li><li>Major data breaches hit the US Air Force Cloud One platform, Todoist, and 1Password</li><li>China’s Salt Typhoon and North Korean hackers deploy new ARTEX malware</li><li>Google DeepMind credits AI self-improvement for recent capability leaps</li><li>Anthropic denies claims that Claude is trained to sabotage work</li><li>Meta Muse AI agent shops Walmart Black Friday deals</li><li>Global privacy crackdown on Meta smart glasses</li><li>New York bans AI chatbot toys for kids following disturbing content scandals</li><li>Using AI as a dating wingman</li><li>Quad9 DNS service deactivates in France</li><li>Why your family needs a shared two-factor authentication (2FA) code</li><li>Scientists keep a human liver alive outside the body for a record seven weeks</li><li>The return of Sweden's Gävlebocken (Gävle Goat) for the holiday season</li></ul>
 <h3>Links</h3>
@@ -165,20 +235,18 @@
 </ul>]]></content:encoded>
   </item>
   <item>
-    <title>1111: That's What Xi Said</title>
-    <itunes:title>That's What Xi Said</itunes:title>
+    <title>This Week in Tech 1111</title>
     <itunes:episode>1111</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <guid isPermaLink="false">twit-archive-ep-1111</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1111</link>
-    <pubDate>Mon, 23 Nov 2026 03:44:09 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="185567190" type="audio/mpeg"/>
-    <itunes:duration>3:12:47</itunes:duration>
-    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863831/hero/TWIT1111_thumbnail.jpg"/>
+    <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="186289423" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:subtitle>Grand Theft Auto VI Releases &amp;amp; Shatters Records</itunes:subtitle>
-    <itunes:summary><![CDATA[Grand Theft Auto VI Releases &amp; Shatters Records]]></itunes:summary>
+    <itunes:subtitle>That's What Xi Said</itunes:subtitle>
+    <itunes:summary><![CDATA[That's What Xi Said]]></itunes:summary>
     <description><![CDATA[<p><strong>Guests:</strong> Mike Elgan, Denise Howell, Nicholas De Leon</p>
 <p>From Anthropic’s record-breaking IPO to the turbulent leadership drama at NVIDIA, Leo and the panel ask if visionary founders really are indispensable, or if their flaws can topple entire companies. Find out what can happen when the tech industry's biggest players stumble.</p><ul><li>Anthropic Debuts on Wall Street as a $2 Trillion Company</li><li>Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math</li><li><em>GTA VI</em> hijacks America</li><li>Mass Surveillance and <em>GTA</em></li><li>Kagi Watch</li><li>Elon Musk says ousting Jensen Huang is like ‘kicking Michael Jordan off your team’</li><li>Jensen Huang agrees to face Congress over NVIDIA scandal</li><li>U.S. Commerce Department Rushed to Clear NVIDIA H200 Exports to China</li><li>Microsoft reveals that an old bug caused the massive outage that took its services offline</li><li>Microsoft CEO Satya Nadella explains why he asked 60K employees to quit</li><li>Waymo has stopped its robotaxis from driving on the freeway</li><li>NYC, LA and Chicago School Districts Weigh Breaking Up With Google Search Over A.I.</li><li>Muse privacy invasions are freaking out Meta staffers, internal chats show</li><li>Signal locks out Siri AI and Gemini, but says it cannot protect the Mac</li><li>Netflix, Fox and the $2bn bid for the 2030 World Cup that could reshape live sports</li><li>YouTube found a new way to inflate view counts</li><li>Pentagon CIO Kirsten Davies replaces Sean Cairncross as US cyber director</li><li>Trump FCC declares California isn't allowed to enforce phone service rules</li><li>CR's Black Friday coverage</li></ul>
 <h3>Links</h3>
@@ -229,20 +297,18 @@
 </ul>]]></content:encoded>
   </item>
   <item>
-    <title>1110: High-End Electronic Drumkits</title>
-    <itunes:title>High-End Electronic Drumkits</itunes:title>
+    <title>This Week in Tech 1110</title>
     <itunes:episode>1110</itunes:episode>
     <itunes:episodeType>full</itunes:episodeType>
     <guid isPermaLink="false">twit-archive-ep-1110</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1110</link>
-    <pubDate>Mon, 16 Nov 2026 02:22:07 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1110/04b03f4d-296d-4181-b174-7b2572ad04e5.mp3" length="161584689" type="audio/mpeg"/>
-    <itunes:duration>2:47:18</itunes:duration>
-    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/episodes/2026/11/863756/hero/TWIT1110_thumbnail.jpg"/>
+    <pubDate>Sun, 15 Nov 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1110/04b03f4d-296d-4181-b174-7b2572ad04e5.mp3" length="160620876" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:subtitle>Air Traffic Control &amp;amp; Microsoft 365 Issues Halt the US</itunes:subtitle>
-    <itunes:summary><![CDATA[Air Traffic Control &amp; Microsoft 365 Issues Halt the US]]></itunes:summary>
+    <itunes:subtitle>High-End Electronic Drumkits</itunes:subtitle>
+    <itunes:summary><![CDATA[High-End Electronic Drumkits]]></itunes:summary>
     <description><![CDATA[<p><strong>Guests:</strong> Harper Reed, Molly White, Patrick Beja</p>
 <p>A nationwide FAA ground halt and a global Microsoft 365 outage reveal just how fragile our high-tech infrastructure has become, with finger-pointing, conflicting explanations, and real questions about how close we are to a true digital meltdown. Plus, NVIDIA CEO Jensen Huang is out after a string of explosive revelations, shaking the foundations of the world’s hottest AI chip company!</p><ul><li>FAA Grounds All US Flights Until Further Notice</li><li>FBI Said to Probe Whether Software Update Caused Mass FAA Outage</li><li>Is Outlook down? Widespread outage hits Microsoft email and other apps</li><li>The Fridge-Hacking Spree Is an Internet-of-Things Wake-Up Call</li><li>NVIDIA CEO Jensen Huang has resigned</li><li>‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Return</li><li>Hachikō | Animated Short Film | Utopai Studios</li><li>Fable 5.2 and Jagged AGI</li><li>Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago</li><li>The next Governor of Alaska was a very active Wikipedia user</li><li>North Korea hacks Binance for around $6.3 billion, some frozen</li><li>When the Boss on the Phone Isn’t Real: How More Than $129 Million Was Stolen Using A.I.</li><li>North Korean hackers steal more than $400 million using video images, FBI says</li><li>Pluralistic: I told you so </li><li>Judge Refuses to Dismiss DRAM Supply Conspiracy Suit Against Samsung, SK Hynix, Micron</li></ul>
 <h3>Links</h3>
