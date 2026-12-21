@@ -19,9 +19,73 @@
   <itunes:owner>
     <itunes:name>This Week in Tech Archive</itunes:name>
   </itunes:owner>
-  <lastBuildDate>Mon, 14 Dec 2026 15:25:21 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 15:21:03 +0000</lastBuildDate>
   <generator>twit-archive</generator>
   <atom:link href="https://kyerussell.github.io/twit-archive/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>This Week in Tech 1115</title>
+    <itunes:episode>1115</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <guid isPermaLink="false">twit-archive-ep-1115</guid>
+    <link>https://twit.tv/shows/this-week-in-tech/episodes/1115</link>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <enclosure url="https://clrtpod.com/m/cdn.twit.tv/audio/twit/twit1115/twit1115.mp3" length="184054154" type="audio/mpeg"/>
+    <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
+    <itunes:author>Leo Laporte</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:subtitle>AI Ponytail</itunes:subtitle>
+    <itunes:summary><![CDATA[AI Ponytail]]></itunes:summary>
+    <description><![CDATA[<p><strong>Guests:</strong> Owen Thomas, Mikah Sargent, Louis Maresca</p>
+<p>AI’s rapid evolution has left even longtime experts rethinking what’s possible, as the conversation shifts from hypothetical doomsday talk to hands-on experiments, jaw-dropping agent demos, and the social friction shaping tomorrow’s tech. From hacked water utilities to AI-driven security agents and supply chain chaos, this year-end episode explores how 2026's biggest tech stories are already reshaping daily life in multiple ways.</p><ul><li>81 US agencies hit by AI hack exploiting Microsoft vulnerability</li><li>Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores</li><li>Never-before-seen cyberweapon used in US water system attacks</li><li>States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</li><li>Executives of the Year: Daniela and Dario Amodei</li><li>A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'</li><li>Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer</li><li>Google Takes on Meta’s Muse With Gemini Agent</li><li>Google’s hard stance on AI search in schools just cost it $1 billion</li><li>New York Times Strikes AI Content Licensing Deal With Google</li><li>NVIDIA's Jensen Huang takes another hit as San Francisco hosts lookalike contest</li><li>TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</li><li>Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school</li><li>Congress Sends Bill Banning Chinese Cars to Trump</li><li>A Kill Switch for AI Chips Is a Security Nightmare</li><li>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</li><li>RTINGS claims LG TVs are gaming reviews</li><li>TP-Link changed its name to Arqorem in the US</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/?taid=6b20ad41dc617b0001dad65f&amp;utm_campaign=trueAnthem%3A+Trending+Content&amp;utm_medium=trueAnthem&amp;utm_source=twitter" rel="nofollow" target="_blank">81 US agencies hit by AI hack exploiting Microsoft vulnerability - what we know - ZDNET</a></li>
+<li><a href="https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store" rel="nofollow" target="_blank">Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores</a></li>
+<li><a href="https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848" rel="nofollow" target="_blank">Never-before-seen cyberweapon used in US water system attacks</a></li>
+<li><a href="https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic" rel="nofollow" target="_blank">States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</a></li>
+<li><a href="https://www.bizjournals.com/sanfrancisco/news/2026/12/18/executive-of-the-year-dario-daniela-amodei.html" rel="nofollow" target="_blank">Executives of the Year: Daniela and Dario Amodei</a></li>
+<li><a href="https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12" rel="nofollow" target="_blank">A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'</a></li>
+<li><a href="https://x.com/jack/status/2099649359017046048" rel="nofollow" target="_blank">jack on X: "open the frontier" / X</a></li>
+<li><a href="https://x.com/danielmiessler/status/2134354833503309865?s=12" rel="nofollow" target="_blank">Daniel Miessler "My read is different."</a></li>
+<li><a href="https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer" rel="nofollow" target="_blank">Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer</a></li>
+<li><a href="https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent" rel="nofollow" target="_blank">Google Takes on Meta’s Muse With Gemini Agent</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools" rel="nofollow" target="_blank">Google’s hard stance on AI search in schools just cost it $1 billion</a></li>
+<li><a href="https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/" rel="nofollow" target="_blank">New York Times Strikes AI Content Licensing Deal With Google</a></li>
+<li><a href="https://www.bizjournals.com/sanfrancisco/news/2026/12/12/nvidia-jensen-huang-lookalike-contest.html" rel="nofollow" target="_blank">Nvidia's Jensen Huang takes another hit as San Francisco hosts lookalike contest</a></li>
+<li><a href="https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features" rel="nofollow" target="_blank">TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</a></li>
+<li><a href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens" rel="nofollow" target="_blank">Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school</a></li>
+<li><a href="https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html" rel="nofollow" target="_blank">Congress Sends Bill Banning Chinese Cars to Trump</a></li>
+<li><a href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare" rel="nofollow" target="_blank">A Kill Switch for AI Chips Is a Security Nightmare</a></li>
+<li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated" rel="nofollow" target="_blank">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></li>
+<li><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" rel="nofollow" target="_blank">RTINGS claims LG TVs are gaming reviews...</a></li>
+<li><a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" rel="nofollow" target="_blank">TP-Link changed its name to Arqorem in the US</a></li>
+</ul>]]></description>
+    <content:encoded><![CDATA[<p><strong>Guests:</strong> Owen Thomas, Mikah Sargent, Louis Maresca</p>
+<p>AI’s rapid evolution has left even longtime experts rethinking what’s possible, as the conversation shifts from hypothetical doomsday talk to hands-on experiments, jaw-dropping agent demos, and the social friction shaping tomorrow’s tech. From hacked water utilities to AI-driven security agents and supply chain chaos, this year-end episode explores how 2026's biggest tech stories are already reshaping daily life in multiple ways.</p><ul><li>81 US agencies hit by AI hack exploiting Microsoft vulnerability</li><li>Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores</li><li>Never-before-seen cyberweapon used in US water system attacks</li><li>States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</li><li>Executives of the Year: Daniela and Dario Amodei</li><li>A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'</li><li>Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer</li><li>Google Takes on Meta’s Muse With Gemini Agent</li><li>Google’s hard stance on AI search in schools just cost it $1 billion</li><li>New York Times Strikes AI Content Licensing Deal With Google</li><li>NVIDIA's Jensen Huang takes another hit as San Francisco hosts lookalike contest</li><li>TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</li><li>Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school</li><li>Congress Sends Bill Banning Chinese Cars to Trump</li><li>A Kill Switch for AI Chips Is a Security Nightmare</li><li>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</li><li>RTINGS claims LG TVs are gaming reviews</li><li>TP-Link changed its name to Arqorem in the US</li></ul>
+<h3>Links</h3>
+<ul>
+<li><a href="https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/?taid=6b20ad41dc617b0001dad65f&amp;utm_campaign=trueAnthem%3A+Trending+Content&amp;utm_medium=trueAnthem&amp;utm_source=twitter" rel="nofollow" target="_blank">81 US agencies hit by AI hack exploiting Microsoft vulnerability - what we know - ZDNET</a></li>
+<li><a href="https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store" rel="nofollow" target="_blank">Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores</a></li>
+<li><a href="https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848" rel="nofollow" target="_blank">Never-before-seen cyberweapon used in US water system attacks</a></li>
+<li><a href="https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic" rel="nofollow" target="_blank">States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks</a></li>
+<li><a href="https://www.bizjournals.com/sanfrancisco/news/2026/12/18/executive-of-the-year-dario-daniela-amodei.html" rel="nofollow" target="_blank">Executives of the Year: Daniela and Dario Amodei</a></li>
+<li><a href="https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12" rel="nofollow" target="_blank">A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'</a></li>
+<li><a href="https://x.com/jack/status/2099649359017046048" rel="nofollow" target="_blank">jack on X: "open the frontier" / X</a></li>
+<li><a href="https://x.com/danielmiessler/status/2134354833503309865?s=12" rel="nofollow" target="_blank">Daniel Miessler "My read is different."</a></li>
+<li><a href="https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer" rel="nofollow" target="_blank">Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer</a></li>
+<li><a href="https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent" rel="nofollow" target="_blank">Google Takes on Meta’s Muse With Gemini Agent</a></li>
+<li><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools" rel="nofollow" target="_blank">Google’s hard stance on AI search in schools just cost it $1 billion</a></li>
+<li><a href="https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/" rel="nofollow" target="_blank">New York Times Strikes AI Content Licensing Deal With Google</a></li>
+<li><a href="https://www.bizjournals.com/sanfrancisco/news/2026/12/12/nvidia-jensen-huang-lookalike-contest.html" rel="nofollow" target="_blank">Nvidia's Jensen Huang takes another hit as San Francisco hosts lookalike contest</a></li>
+<li><a href="https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features" rel="nofollow" target="_blank">TikTok hit with record $1.6 billion EU fine over ‘addictive’ design</a></li>
+<li><a href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens" rel="nofollow" target="_blank">Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school</a></li>
+<li><a href="https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html" rel="nofollow" target="_blank">Congress Sends Bill Banning Chinese Cars to Trump</a></li>
+<li><a href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare" rel="nofollow" target="_blank">A Kill Switch for AI Chips Is a Security Nightmare</a></li>
+<li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated" rel="nofollow" target="_blank">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></li>
+<li><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" rel="nofollow" target="_blank">RTINGS claims LG TVs are gaming reviews...</a></li>
+<li><a href="https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban" rel="nofollow" target="_blank">TP-Link changed its name to Arqorem in the US</a></li>
+</ul>]]></content:encoded>
+  </item>
   <item>
     <title>This Week in Tech 1114</title>
     <itunes:episode>1114</itunes:episode>
@@ -29,7 +93,7 @@
     <guid isPermaLink="false">twit-archive-ep-1114</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1114</link>
     <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1114/2eb8cc14-cce7-43e4-8200-52654beb8a10.mp3" length="158594192" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1114/2eb8cc14-cce7-43e4-8200-52654beb8a10.mp3" length="159555498" type="audio/mpeg"/>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -103,7 +167,7 @@
     <guid isPermaLink="false">twit-archive-ep-1113</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1113</link>
     <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1113/9bac599d-edfc-4a59-ae0d-404ec0853633.mp3" length="193613739" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1113/9bac599d-edfc-4a59-ae0d-404ec0853633.mp3" length="196018259" type="audio/mpeg"/>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -161,7 +225,7 @@
     <guid isPermaLink="false">twit-archive-ep-1112</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1112</link>
     <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="171683003" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1112/73948de7-1a16-457d-9ece-ce71014d677c.mp3" length="173125380" type="audio/mpeg"/>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
@@ -241,7 +305,7 @@
     <guid isPermaLink="false">twit-archive-ep-1111</guid>
     <link>https://twit.tv/shows/this-week-in-tech/episodes/1111</link>
     <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
-    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="186289423" type="audio/mpeg"/>
+    <enclosure url="https://cdn.twit.tv/cap/twit_1111/f8ad322f-fa91-406e-b92e-6f2c81ddb182.mp3" length="187010820" type="audio/mpeg"/>
     <itunes:image href="https://elroy.twit.tv/sites/default/files/images/shows/this_week_in_tech/album_art/twit_2022albumart_standard_2048.jpg"/>
     <itunes:author>Leo Laporte</itunes:author>
     <itunes:explicit>false</itunes:explicit>
